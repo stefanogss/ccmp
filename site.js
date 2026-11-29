@@ -1,7 +1,6 @@
 (function () {
   var EXPOS = [['hassis.html', 'Hassis: um olhar em movimento', 'Casa Bocaiuva'], ['edla.html', 'Sob o olhar de Edla', 'Casa do Barão'], ['antigo-novo.html', 'Entre o antigo e o novo', 'Casa do Barão']];
-  var CCMP = [['sobre.html#criacao', 'Criação do Centro Cultural', 'O CCMP'], ['linha-do-tempo.html', 'Linha do tempo', 'Cronologia'], ['sobre.html#ministerio-publico', 'O Ministério Público', 'Instituição']];
-  var NAV = [['index.html', 'Início'], ['exposicoes.html', 'Exposições', EXPOS], ['sobre.html', 'O CCMP', CCMP], ['galeria.html', 'Galeria'], ['visite.html', 'Visite']];
+  var NAV = [['index.html', 'Início'], ['exposicoes.html', 'Exposições', EXPOS], ['sobre.html', 'O CCMP'], ['galeria.html', 'Galeria'], ['visite.html', 'Visite']];
   var pagina = (location.pathname.split('/').pop() || 'index.html');
   var aqui = pagina;
   NAV.forEach(function (n) { if (n[2] && n[2].some(function (e) { return e[0].split('#')[0] === pagina; })) aqui = n[0]; });
