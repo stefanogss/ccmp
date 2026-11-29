@@ -124,6 +124,20 @@
     });
   }
 
+  var filtroTempo = document.querySelector('.filtro-tempo');
+  if (filtroTempo) {
+    var botoesTempo = filtroTempo.querySelectorAll('button');
+    botoesTempo.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var casa = b.dataset.casa;
+        botoesTempo.forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+        document.querySelectorAll('.tempo li').forEach(function (li) {
+          li.hidden = casa !== 'todas' && li.dataset.casa.split(' ').indexOf(casa) < 0;
+        });
+      });
+    });
+  }
+
   var caixa = document.createElement('dialog'); caixa.className = 'caixa'; caixa.setAttribute('aria-label', 'Foto ampliada');
   caixa.innerHTML = '<button class="fechar" type="button">Fechar</button><button class="ant" type="button" aria-label="Foto anterior">‹</button>' +
     '<figure><img alt=""><figcaption><span></span> <a target="_blank" rel="noopener">Ver no Flickr</a></figcaption></figure>' +
@@ -134,7 +148,7 @@
   function registra() {
     var vistos = {};
     lista = [].slice.call(document.querySelectorAll('.foto:not([hidden]) img')).filter(function (i) {
-      var g = grande(i); if (vistos[g]) return false; vistos[g] = 1; return true;
+      var g = grande(i); if (vistos[g] || i.closest('[hidden]')) return false; vistos[g] = 1; return true;
     });
   }
   function mostra() {
