@@ -25,8 +25,8 @@
   document.getElementById('rodape').innerHTML =
     '<footer class="rodape"><div class="faixa rodape-grade">' +
     '<div><p class="rodape-titulo">Centro Cultural do MPSC</p><p>Rua Bocaiúva, 1750 · Centro<br>Florianópolis/SC · CEP 88015-904</p></div>' +
-    '<div><p class="rotulo">Visitação</p><p>Segunda a sexta-feira, das 10h às 18h<br>Entrada gratuita</p></div>' +
-    '<div><p class="rotulo">Agendamento</p><p><a href="mailto:centrocultural@mpsc.mp.br">centrocultural@mpsc.mp.br</a><br><a href="tel:+554832299200">(48) 3229-9200</a></p></div>' +
+    '<div><p class="rotulo">Visitação</p><p>Segunda a sexta-feira, das 10h às 18h<br>Entrada gratuita e livre, sem agendamento</p></div>' +
+    '<div><p class="rotulo">Grupos e escolas</p><p><a href="mailto:centrocultural@mpsc.mp.br">centrocultural@mpsc.mp.br</a><br><a href="tel:+554832299200">(48) 3229-9200</a></p></div>' +
     '<div><p class="rotulo">Realização</p><div class="logos"><a href="https://www.mpsc.mp.br/" target="_blank" rel="noopener"><img src="marca/mpsc.png" alt="Ministério Público de Santa Catarina (abre o site do MPSC)"></a><a href="https://ceaf.mpsc.mp.br/" target="_blank" rel="noopener"><img src="marca/ceaf.png" alt="Centro de Estudos e Aperfeiçoamento Funcional (abre o site do CEAF)"></a></div></div>' +
     '</div></footer>';
 

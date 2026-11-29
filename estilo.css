@@ -236,3 +236,9 @@ h1{font-size:clamp(2.7rem,6vw,4.8rem)}h2{font-size:clamp(2.05rem,4vw,3.1rem);col
 .titulo-expo{font-size:clamp(1.5rem,2.4vw,1.9rem);margin-bottom:6px}
 .fatos.lado{grid-template-columns:1fr 1fr;margin-top:clamp(32px,4vw,48px)}
 @media(max-width:900px){.fatos.lado{grid-template-columns:1fr}}
+
+/* Rodada 5 */
+.tempo b.longo{font-size:1.05rem;line-height:1.05;text-align:center;padding:0 6px}
+@media(max-width:900px){.tempo b.longo{font-size:.8rem;padding:0 4px}}
+.curiosidade{max-width:760px}
+.livro{max-width:380px;justify-self:center}.livro img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);box-shadow:var(--sombra)}.livro p{margin-top:18px;text-align:center}
