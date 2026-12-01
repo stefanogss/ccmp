@@ -243,3 +243,10 @@ h1{font-size:clamp(2.7rem,6vw,4.8rem)}h2{font-size:clamp(2.05rem,4vw,3.1rem);col
 .curiosidade{max-width:760px}
 .livro{max-width:380px;justify-self:center}.livro img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--linha);border-radius:var(--raio);box-shadow:var(--sombra)}.livro p{margin-top:18px;text-align:center}
 .filtros{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.filtros button{font:500 .92rem var(--sans);padding:8px 16px;background:#fff;color:var(--verde-escuro);border:1px solid var(--linha);border-radius:999px;cursor:pointer;transition:background .2s}.filtros button:hover{background:var(--menta)}.filtros button[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff}.tempo li[hidden]{display:none}
+
+/* Bibliografia */
+.biblio{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.biblio li{line-height:1.55;padding-left:16px;border-left:2px solid var(--linha);max-width:880px}
+.biblio a{overflow-wrap:anywhere}
+.biblio.duas-col{grid-template-columns:1fr 1fr;gap:14px 40px}
+@media(max-width:900px){.biblio.duas-col{grid-template-columns:1fr}}
